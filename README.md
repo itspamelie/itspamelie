@@ -1,75 +1,214 @@
-<div align="center">
-   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true" />
-</div>
+ <div align="center">
 
-<h3 align="center">
-  Hola, soy Pamela Martínez Moreno
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+ <h1>Pamela Martínez Moreno</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Ingeniera+en+Sistemas+Computacionales;Especialidad+en+Desarrollo+Web+%7C+Full+Stack;Reci%C3%A9n+Egresada+(A+la+espera+de+t%C3%ADtulo)&center=true&width=650&height=50">
-</p>
+ <p>
+   <strong>Desarrolladora de Software Full-Stack · APIs &amp; Bases de Datos</strong>
+ </p>
 
----
+ <p>
+   <code>Chihuahua, Chihuahua</code> &nbsp;·&nbsp;
+   <code>Disponibilidad remota / presencial</code> &nbsp;·&nbsp;
+   <code>Inglés B2 — Oxford Placement Test</code>
+ </p>
 
-- 👩‍💻 Ingeniera en Sistemas Computacionales, con especialidad en **Desarrollo Web** y enfoque en crear soluciones de software eficientes, escalables y centradas en el usuario.
-- 💻 Experiencia en **desarrollo web full stack**, construcción de APIs y aplicaciones con **Python (FastAPI)** y **ASP.NET (C#)**, interfaces modernas con **React**, **Tailwind CSS** y **shadcn/ui**, además de **gestión de bases de datos**.
-- 🌱 En constante aprendizaje de nuevas tecnologías, arquitectura de software y buenas prácticas para aportar valor desde el primer día.
+ <br />
 
----
+ <p>
+   <a href="https://itspamelie.github.io/Portafolio/" target="_blank">
+     <img src="https://img.shields.io/badge/PORTAFOLIO_ES-09090B?style=for-the-badge&logo=vercel&logoColor=FAFAFA"
+     alt="Portafolio ES" />
+   </a>
+   <a href="https://itspamelie.github.io/Portafolio/?lang=en" target="_blank">
+     <img src="https://img.shields.io/badge/PORTFOLIO_EN-27272A?style=for-the-badge&logo=vercel&logoColor=FAFAFA"
+     alt="Portfolio EN" />
+   </a>
+   <a href="https://www.linkedin.com/in/pamela-martinez-4b4a4439a" target="_blank">
+     <img src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=FAFAFA"
+     alt="LinkedIn" />
+   </a>
+   <a href="https://www.credly.com/users/pamela-martinez.17509a63" target="_blank">
+     <img src="https://img.shields.io/badge/CREDLY-18181B?style=for-the-badge&logo=credly&logoColor=FAFAFA"
+     alt="Credly" />
+   </a>
+   <a href="mailto:pamelamartinez2003@hotmail.com">
+     <img src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=FAFAFA"
+     alt="Email" />
+   </a>
+ </p>
 
-## 🛠 Tech Stack
+ </div>
 
-#### 💻 Lenguajes
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+ <br />
 
-#### ⚛️ Frameworks, Backend y UI
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?style=for-the-badge&logo=FastAPI&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-5C2D91.svg?style=for-the-badge&logo=.net&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-%23000000.svg?style=for-the-badge&logo=shadcnui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+ <table align="center" width="100%">
+   <tr>
+     <td align="center" width="25%">
+       <h3>4+</h3>
+       <sub><strong>Sistemas en producción</strong><br />Visteon Corporation</sub>
+     </td>
+     <td align="center" width="25%">
+       <h3>5</h3>
+       <sub><strong>Motores SQL</strong><br />SQL Server · Azure · Postgres · MySQL · SQLite</sub>
+     </td>
+     <td align="center" width="25%">
+       <h3>B2</h3>
+       <sub><strong>Inglés certificado</strong><br />Oxford Placement Test</sub>
+     </td>
+     <td align="center" width="25%">
+       <h3>4 años</h3>
+       <sub><strong>Atención técnica y CRM</strong><br />Comunicación y resolución</sub>
+     </td>
+   </tr>
+ </table>
 
-#### 🗄️ Bases de Datos
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-%23CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%2300748F.svg?style=for-the-badge&logo=database&logoColor=white)
+ <br />
 
-#### 🛠️ Herramientas y Otros
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-%23000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![DBeaver](https://img.shields.io/badge/DBeaver-%23382723.svg?style=for-the-badge&logo=dbeaver&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-%233DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino-%2300979D.svg?style=for-the-badge&logo=arduino&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
+ ### Sobre mí
 
----
+ Egresada de **Ingeniería en Sistemas Computacionales** (en trámite de titulación), enfocada en **desarrollo
+ backend, APIs REST y bases de datos**. Durante mi experiencia como **Engineering Intern en Visteon Corporation**
+ diseñé, optimicé y desplegué aplicaciones internas actualmente en producción utilizando **Python (FastAPI)**,
+ **C# / ASP.NET**, **React + shadcn/ui** y múltiples motores **SQL**, trabajando con **grandes volúmenes de
+ datos**, **migraciones con scripts de Python** y **afinación de consultas**.
 
-<div align="center">
-  <h2>Contáctame 🤝</h2>
-  <p>
-    <a href="mailto:pamelamartinez2003@hotmail.com">
-      <img align="center" src="https://img.icons8.com/color/48/microsoft-outlook-2019.png" alt="outlook" height="45" width="45" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/pamela-mart%C3%ADnez-4b4a4439a/" target="_blank">
-      <img align="center" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="linkedin" height="45" width="45" />
-    </a>
-  </p>
-  <br>
-  <img src="https://visitcount.itsvg.in/api?id=TU_USUARIO&icon=3&color=6" alt="profile views" />
-</div>
+ <br />
+
+ ### Sistemas y módulos en producción — Visteon Corporation
+
+ <table width="100%">
+   <tr>
+     <td valign="top" width="50%">
+       <strong>Monitor de Procesos en Tiempo Real (Gantt)</strong><br /><br />
+       Seguimiento en vivo del estatus, avance y dependencias de todos los procesos operativos de la empresa
+       mediante una gráfica de Gantt.<br /><br />
+       <code>Python</code> <code>FastAPI</code> <code>React</code> <code>SQL Server</code>
+     </td>
+     <td valign="top" width="50%">
+       <strong>Módulo de Carga Mensual (Excel → BD)</strong><br /><br />
+       Validación automática de estructura y reglas de negocio para la ingesta masiva mensual de archivos Excel
+       hacia bases de datos corporativas.<br /><br />
+       <code>Python</code> <code>ETL / Excel</code> <code>SQL Server</code> <code>Alto volumen</code>
+     </td>
+   </tr>
+   <tr>
+     <td valign="top" width="50%">
+       <strong>Portal Interno de Documentación</strong><br /><br />
+       Portal centralizado para documentación técnica de proyectos de software con búsqueda rápida, control de
+       acceso por roles (RBAC) e identidad visual por proyecto.<br /><br />
+       <code>Python</code> <code>FastAPI</code> <code>React</code> <code>shadcn/ui</code> <code>RBAC</code>
+     </td>
+     <td valign="top" width="50%">
+       <strong>Gestor Multi-Motor de Bases de Datos</strong><br /><br />
+       Herramienta unificada desarrollada de forma independiente para consultar y administrar múltiples motores
+       SQL corporativos desde una sola interfaz.<br /><br />
+       <code>Python</code> <code>SQL Server</code> <code>Azure SQL</code> <code>PostgreSQL</code>
+       <code>SQLite</code>
+     </td>
+   </tr>
+ </table>
+
+ <br />
+
+ ### Stack Técnico
+
+ <table width="100%">
+   <tr>
+     <td valign="top" width="50%">
+       <strong>Backend &amp; APIs</strong><br /><br />
+       <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=FAFAFA"
+       alt="Python" />
+       <img src="https://img.shields.io/badge/FastAPI-18181B?style=for-the-badge&logo=fastapi&logoColor=FAFAFA"
+       alt="FastAPI" />
+       <img src="https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=dotnet&logoColor=FAFAFA"
+       alt="C#" />
+       <img src="https://img.shields.io/badge/ASP.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=FAFAFA"
+       alt="ASP.NET" />
+       <img src="https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=FAFAFA" alt="PHP"
+       />
+       <img src="https://img.shields.io/badge/Laravel-18181B?style=for-the-badge&logo=laravel&logoColor=FAFAFA"
+       alt="Laravel" />
+       <img src="https://img.shields.io/badge/Java-18181B?style=for-the-badge&logo=openjdk&logoColor=FAFAFA"
+       alt="Java" />
+       <img src="https://img.shields.io/badge/REST_APIs-27272A?style=for-the-badge" alt="REST APIs" />
+       <img src="https://img.shields.io/badge/JWT_%2F_RBAC-27272A?style=for-the-badge" alt="JWT / RBAC" />
+     </td>
+     <td valign="top" width="50%">
+       <strong>Bases de Datos &amp; Ingeniería de Datos</strong><br /><br />
+       <img src="https://img.shields.io/badge/SQL_Server-18181B?style=for-the-badge&logo=microsoftsqlserver&logoColor=FAFAFA" alt="SQL Server" />
+       <img src="https://img.shields.io/badge/Azure_SQL-18181B?style=for-the-badge" alt="Azure SQL" />
+       <img
+       src="https://img.shields.io/badge/PostgreSQL-18181B?style=for-the-badge&logo=postgresql&logoColor=FAFAFA"
+       alt="PostgreSQL" />
+       <img src="https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=FAFAFA"
+       alt="MySQL" />
+       <img src="https://img.shields.io/badge/SQLite-18181B?style=for-the-badge&logo=sqlite&logoColor=FAFAFA"
+       alt="SQLite" />
+       <img src="https://img.shields.io/badge/DBeaver-18181B?style=for-the-badge&logo=dbeaver&logoColor=FAFAFA"
+       alt="DBeaver" />
+       <img src="https://img.shields.io/badge/SQL_Tuning-27272A?style=for-the-badge" alt="SQL Tuning" />
+       <img src="https://img.shields.io/badge/Migraciones_Python-27272A?style=for-the-badge" alt="Migraciones
+       Python" />
+     </td>
+   </tr>
+   <tr>
+     <td valign="top" width="50%">
+       <strong>Frontend &amp; Móvil</strong><br /><br />
+       <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=FAFAFA"
+       alt="React" />
+       <img
+       src="https://img.shields.io/badge/shadcn%2Fui-18181B?style=for-the-badge&logo=shadcnui&logoColor=FAFAFA"
+       alt="shadcn/ui" />
+       <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=for-the-badge&logo=tailwindcss&logoColor=FAFAFA" alt="Tailwind CSS" />
+       <img
+       src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=FAFAFA"
+       alt="JavaScript" />
+       <img src="https://img.shields.io/badge/React_Native-18181B?style=for-the-badge&logo=react&logoColor=FAFAFA"
+       alt="React Native" />
+       <img
+       src="https://img.shields.io/badge/AngularJS-18181B?style=for-the-badge&logo=angularjs&logoColor=FAFAFA"
+       alt="AngularJS" />
+       <img
+       src="https://img.shields.io/badge/Bootstrap-18181B?style=for-the-badge&logo=bootstrap&logoColor=FAFAFA"
+       alt="Bootstrap" />
+     </td>
+     <td valign="top" width="50%">
+       <strong>Automatización, Sistemas y Herramientas</strong><br /><br />
+       <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=FAFAFA" alt="Git"
+       />
+       <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA"
+       alt="GitHub" />
+       <img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=FAFAFA"
+       alt="Linux" />
+       <img src="https://img.shields.io/badge/Redes_CCNA-27272A?style=for-the-badge" alt="CCNA" />
+       <img src="https://img.shields.io/badge/CRM-27272A?style=for-the-badge" alt="CRM" />
+     </td>
+   </tr>
+ </table>
+
+ <br />
+
+ ### Formación, certificaciones y contacto
+
+ <table width="100%">
+   <tr>
+     <td valign="top" width="50%">
+       <strong>Formación y Certificaciones</strong><br /><br />
+       • <strong>Ing. en Sistemas Computacionales</strong> — ITSNCG <em>(2022–2026)</em><br />
+       • <strong>Inglés B2</strong> — Oxford Placement Test<br />
+       • <strong>IBM SkillsBuild (2026)</strong> — AI Fundamentals<br />
+       • <strong>Cisco NetAcad (2025)</strong> — CCNA ITN, Python Essentials 1, Linux Unhatched
+     </td>
+     <td valign="top" width="50%">
+       <strong>Contacto directo</strong><br /><br />
+       • <strong>Portafolio:</strong> <a
+       href="https://itspamelie.github.io/Portafolio/">itspamelie.github.io/Portafolio</a><br />
+       • <strong>English version:</strong> <a href="https://itspamelie.github.io/Portafolio/?lang=en">Portfolio in
+       English</a><br />
+       • <strong>LinkedIn:</strong> <a
+       href="https://www.linkedin.com/in/pamela-martinez-4b4a4439a">pamela-martinez-4b4a4439a</a><br />
+       • <strong>Correo:</strong> <a
+       href="mailto:pamelamartinez2003@hotmail.com">pamelamartinez2003@hotmail.com</a>
+     </td>
+   </tr>
+ </table>
