@@ -45,7 +45,7 @@
    <tr>
      <td align="center" width="25%">
        <h3>4+</h3>
-       <sub><strong>Sistemas en producción</strong><br /></sub>
+       <sub><strong>Sistemas en producción</strong><br />Realizados en residencias</sub>
      </td>
      <td align="center" width="25%">
        <h3>5</h3>
@@ -67,14 +67,14 @@
  ### Sobre mí
 
  Egresada de **Ingeniería en Sistemas Computacionales** (en trámite de titulación), enfocada en **desarrollo
- backend, APIs REST y bases de datos**. Durante mi experiencia como **Engineering Intern en Visteon Corporation**
+ backend, APIs REST y bases de datos**. Durante mi experiencia como **Engineering Intern en Visteon **
  diseñé, optimicé y desplegué aplicaciones internas actualmente en producción utilizando **Python (FastAPI)**,
  **C# / ASP.NET**, **React + shadcn/ui** y múltiples motores **SQL**, trabajando con **grandes volúmenes de
  datos**, **migraciones con scripts de Python** y **afinación de consultas**.
 
  <br />
 
- ### Sistemas y módulos en producción — Visteon Corporation
+ ### Sistemas y módulos en producción — 
 
  <table width="100%">
    <tr>
