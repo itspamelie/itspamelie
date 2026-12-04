@@ -45,7 +45,7 @@
    <tr>
      <td align="center" width="25%">
        <h3>4+</h3>
-       <sub><strong>Sistemas en producción</strong><br />Visteon Corporation</sub>
+       <sub><strong>Sistemas en producción</strong><br /></sub>
      </td>
      <td align="center" width="25%">
        <h3>5</h3>
